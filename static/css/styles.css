@@ -1,0 +1,359 @@
+/* readingcues.com — Warm Literary Editorial & Comprehension Studio
+ * Global Tokens, Literary Masthead, Buttons & Colophon Footer
+ */
+
+:root {
+  --oxblood: #5c2335;
+  --oxblood-deep: #3d1522;
+  --cream: #f8f2e8;
+  --ivory: #fffcf6;
+  --sepia: #f2e6d0;
+  --ink: #2c1e22;
+  --muted: #6f5d61;
+  --rule: #dfd3c2;
+  --cognac: #b87c4b;
+  --cognac-tint: rgba(184, 124, 75, 0.24);
+  --sage: #6f8248;
+  --sage-tint: rgba(111, 130, 72, 0.24);
+  --rose-tint: rgba(92, 35, 53, 0.16);
+  --font-title: "Montserrat", system-ui, sans-serif;
+  --font-sub: "Lora", Georgia, serif;
+  --font-body: "Hind Madurai", system-ui, sans-serif;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --shadow-page: 0 14px 36px rgba(61, 21, 34, 0.07);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-title);
+  color: var(--oxblood);
+  letter-spacing: -0.02em;
+  margin-top: 0;
+}
+
+a {
+  color: inherit;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.page-container {
+  width: min(1140px, calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+
+/* Single-Row Literary Masthead */
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: rgba(248, 242, 232, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.masthead-inner {
+  width: min(1140px, calc(100% - 2.5rem));
+  margin-inline: auto;
+  min-height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.masthead-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+}
+
+.bookmark-mark {
+  width: 24px;
+  height: 28px;
+  color: var(--oxblood);
+  display: grid;
+  place-items: center;
+}
+
+.bookmark-mark svg {
+  width: 22px;
+  height: 26px;
+}
+
+.brand-name {
+  font-family: var(--font-title);
+  font-weight: 800;
+  font-size: 1.12rem;
+  color: var(--oxblood);
+  letter-spacing: -0.02em;
+}
+
+.brand-ext {
+  color: var(--cognac);
+}
+
+.journal-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.journal-nav a {
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--muted);
+  transition: color 0.16s ease;
+}
+
+.journal-nav a:hover,
+.journal-nav a[aria-current="page"] {
+  color: var(--oxblood);
+}
+
+.nav-divider {
+  width: 1px;
+  height: 18px;
+  background: var(--rule);
+}
+
+.nav-hub-quiet {
+  font-family: var(--font-sub);
+  font-style: italic;
+  color: var(--oxblood) !important;
+}
+
+.nav-inquire-btn {
+  padding: 0.42rem 0.95rem;
+  background: var(--oxblood);
+  color: var(--ivory) !important;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-title);
+  font-weight: 700 !important;
+  font-size: 0.8rem !important;
+}
+
+.nav-inquire-btn:hover {
+  background: var(--oxblood-deep);
+}
+
+.masthead-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  padding: 0.42rem;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.masthead-toggle span:not(.sr-only) {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--oxblood);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.78rem 1.4rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 0.86rem;
+  text-decoration: none;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.18s ease, border-color 0.18s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn--oxblood {
+  background: var(--oxblood);
+  color: var(--ivory);
+}
+
+.btn--oxblood:hover {
+  background: var(--oxblood-deep);
+}
+
+.btn--paper {
+  background: var(--ivory);
+  color: var(--oxblood);
+  border-color: var(--rule);
+}
+
+.btn--paper:hover {
+  border-color: var(--oxblood);
+}
+
+.btn--full {
+  width: 100%;
+}
+
+.journal-kicker {
+  font-family: var(--font-title);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cognac);
+  margin: 0 0 0.5rem;
+}
+
+/* Colophon Footer */
+.colophon-footer {
+  background: var(--oxblood-deep);
+  color: #dfd0d3;
+  padding: 3rem 0 1.75rem;
+  border-top: 3px solid var(--cognac);
+}
+
+.colophon-inner {
+  width: min(1140px, calc(100% - 2.5rem));
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255, 252, 246, 0.14);
+}
+
+.colophon-name {
+  font-family: var(--font-title);
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--ivory);
+  text-decoration: none;
+}
+
+.colophon-brand p {
+  font-family: var(--font-sub);
+  color: #c9b4b8;
+  margin: 0.45rem 0 0;
+}
+
+.colophon-label {
+  display: block;
+  font-family: var(--font-title);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #dfb086;
+  margin-bottom: 0.55rem;
+}
+
+.colophon-col a {
+  display: block;
+  color: #f4ebe4;
+  text-decoration: none;
+  margin-bottom: 0.4rem;
+}
+
+.colophon-col a:hover {
+  color: #dfb086;
+}
+
+.colophon-bottom {
+  width: min(1140px, calc(100% - 2.5rem));
+  margin-inline: auto;
+  padding-top: 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.82rem;
+  color: #aa9297;
+}
+
+.toast {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  background: var(--oxblood-deep);
+  color: var(--ivory);
+  border-left: 4px solid var(--cognac);
+  padding: 0.72rem 1.1rem;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 12px 26px rgba(61, 21, 34, 0.25);
+  font-size: 0.88rem;
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 100;
+}
+
+.toast.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 900px) {
+  .masthead-toggle {
+    display: inline-flex;
+  }
+
+  .journal-nav {
+    display: none;
+    position: absolute;
+    top: 66px;
+    left: 0;
+    right: 0;
+    background: var(--cream);
+    border-bottom: 1px solid var(--rule);
+    padding: 1.2rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .journal-nav.is-open {
+    display: flex;
+  }
+
+  .nav-divider {
+    display: none;
+  }
+
+  .colophon-inner {
+    grid-template-columns: 1fr;
+  }
+}

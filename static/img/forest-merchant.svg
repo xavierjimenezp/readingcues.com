@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-labelledby="title desc">
+  <title id="title">The leafy wooden merchant</title>
+  <desc id="desc">An original geometric wooden character with a leafy crown, round nose, and folded hands, standing in a small forest clearing.</desc>
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a68a64"/>
+      <stop offset="1" stop-color="#7f4f24"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c2c5aa"/>
+      <stop offset="1" stop-color="#656d4a"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="210" cy="374" rx="132" ry="18" fill="#656d4a" opacity=".18"/>
+  <path d="M70 365c18-44 38-57 63-37 12-48 42-61 65-21 22-38 55-35 66 4 25-20 48-8 58 54Z" fill="#a4ac86" opacity=".65"/>
+  <path d="M105 365c7-54 20-89 39-89s31 35 39 89M276 365c-7-54-20-89-39-89s-31 35-39 89" fill="none" stroke="#582f0e" stroke-width="8" stroke-linecap="round" opacity=".45"/>
+  <!-- Body and arms are deliberately simple, original wooden shapes. -->
+  <path d="M142 190c-25 18-37 58-31 105l16 66h166l16-66c6-47-6-87-31-105Z" fill="url(#wood)" stroke="#582f0e" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M157 211c-18 22-27 57-24 91M263 211c18 22 27 57 24 91" fill="none" stroke="#936639" stroke-width="6" stroke-linecap="round"/>
+  <path d="M151 337h118l12 31H139Z" fill="#582f0e"/>
+  <path d="M164 368v12M256 368v12" stroke="#333d29" stroke-width="12" stroke-linecap="round"/>
+  <!-- Folded hands rest in front of the body. -->
+  <path d="M133 259c19-9 42-4 60 14l17 17-22 22-55-25c-12-5-12-22 0-28Z" fill="#a68a64" stroke="#582f0e" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M287 259c-19-9-42-4-60 14l-17 17 22 22 55-25c12-5 12-22 0-28Z" fill="#a68a64" stroke="#582f0e" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M174 290c22 8 50 8 72 0" fill="none" stroke="#582f0e" stroke-width="5" stroke-linecap="round"/>
+  <!-- Head, ears, and friendly geometric face. -->
+  <path d="M145 91c0-35 27-57 65-57s65 22 65 57v70c0 42-27 65-65 65s-65-23-65-65Z" fill="url(#wood)" stroke="#582f0e" stroke-width="7"/>
+  <path d="M145 130c-20-9-30 2-27 22 3 17 15 25 29 18M275 130c20-9 30 2 27 22-3 17-15 25-29 18" fill="#a68a64" stroke="#582f0e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M169 128c8-7 17-7 25 0M226 128c8-7 17-7 25 0" fill="none" stroke="#333d29" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="184" cy="145" r="5" fill="#333d29"/><circle cx="236" cy="145" r="5" fill="#333d29"/>
+  <path d="M210 143c-8 15-10 25 0 29 10-4 8-14 0-29Z" fill="#936639" stroke="#582f0e" stroke-width="4"/>
+  <path d="M187 193c15 10 31 10 46 0" fill="none" stroke="#333d29" stroke-width="5" stroke-linecap="round"/>
+  <path d="M170 105c25-13 55-13 80 0" fill="none" stroke="#c2c5aa" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+  <!-- An original leafy crown, not a character likeness. -->
+  <path d="M151 65C122 43 124 17 132 10c25 3 39 17 43 42M269 65c29-22 27-48 19-55-25 3-39 17-43 42" fill="url(#leaf)" stroke="#414833" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M180 48C158 25 164 4 174-2c20 8 29 24 26 45M240 48c22-23 16-44 6-50-20 8-29 24-26 45" fill="url(#leaf)" stroke="#414833" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M210 37C190 17 195-2 207-8c18 9 25 25 18 43" fill="#a4ac86" stroke="#414833" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M139 30 178 61M281 30 242 61M176 12l22 30M264 12l-24 30M207 5v29" stroke="#414833" stroke-width="4" stroke-linecap="round"/>
+  <path d="M132 78c42-22 114-22 156 0l-9 22c-42-17-96-17-138 0Z" fill="#656d4a" stroke="#414833" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Small original shop details. -->
+  <path d="M177 229h66l-8 38h-50Z" fill="#c2c5aa" stroke="#582f0e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M190 229v-12h40v12M197 244h26" fill="none" stroke="#582f0e" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="210" cy="255" r="4" fill="#582f0e"/>
+</svg>
